@@ -1,0 +1,4 @@
+{"timestamp": "2026-06-13T00:45:32.471933", "action": "linkedin_post", "file": "LINKEDIN_TEST_POST.md", "result": "success - post id: urn:li:share:7471286592368865280"}
+{"timestamp": "2026-06-13T11:48:47.961860", "action": "linkedin_post", "file": "LINKEDIN_DRAFT.md", "result": "success - post id: urn:li:share:7471453503677403136"}
+{"timestamp": "2026-06-13T11:54:26.471687", "action": "linkedin_post", "file": "LINKEDIN_DRAFT.md", "result": "error: 422 - {\"errorDetailType\":\"com.linkedin.common.error.BadRequest\",\"message\":\"com.linkedin.content.common.exception.BadRequestResponseException: Content is a duplicate of urn:li:share:7471454923780526080\",\"errorDetails\":{\"inputErrors\":[{\"description\":\"Duplicate post is detected\",\"input\":{},\"code\":\"DUPLICATE_POST\"}]},\"status\":422}"}
+{"timestamp": "2026-06-13T12:00:58.240789", "action": "linkedin_post", "file": "LINKEDIN_POST.md", "result": "success - post id: urn:li:share:7471456566274256896"}

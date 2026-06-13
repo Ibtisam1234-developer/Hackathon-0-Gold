@@ -1,0 +1,9 @@
+python-dotenv
+watchdog
+PyYAML
+requests
+httpx
+tweepy
+python-frontmatter
+fastapi
+uvicorn

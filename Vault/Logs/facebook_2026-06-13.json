@@ -1,0 +1,4 @@
+{"timestamp": "2026-06-13T00:19:15.637938", "action": "facebook_post", "file": "FACEBOOK_TEST_POST.md", "result": "error: 400 - {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 02-Jun-26 01:00:00 PDT. The current time is Friday, 12-Jun-26 12:19:15 PDT.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"A2EsOCGwMlFge9Kl0YKzh56\"}}"}
+{"timestamp": "2026-06-13T11:45:25.490445", "message": "## Post Content\nThis is a live test post for Facebook from my Personal AI Employee! #AI #Automation", "result": "success"}
+{"timestamp": "2026-06-13T11:53:37.716502", "message": "## Post Content\nThis is a live test post for Facebook from my Personal AI Employee! #AI #Automation", "result": "success"}
+{"timestamp": "2026-06-13T12:02:22.109613", "message": "## Post Content\nThis is a live test post for Facebook from my Personal AI Employee! #AI #Automation", "result": "success"}

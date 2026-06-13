@@ -1,0 +1,2 @@
+{"timestamp": "2026-06-02T22:24:04.662127", "text": "## Tweet Content\nThis is a live test tweet from my Personal AI Employee. #GoldTier #Automation", "result": "error: 403 Forbidden\nYour client app is not configured with the appropriate oauth1 app permissions for this endpoint."}
+{"timestamp": "2026-06-02T22:31:26.637824", "text": "## Tweet Content\nThis is a live test tweet from my Personal AI Employee. #GoldTier #Automation", "result": "error: 402 Payment Required\nYour enrolled account [2061858093860851712] does not have any credits to fulfill this request."}

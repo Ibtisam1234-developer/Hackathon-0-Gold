@@ -1,0 +1,12 @@
+{
+  "personal": {
+    "email_domains": ["gmail.com"],
+    "whatsapp_contacts": ["family", "friends"],
+    "bank_account_id": "personal_checking"
+  },
+  "business": {
+    "email_domains": ["yourcompany.com"],
+    "whatsapp_contacts": ["clients", "vendors"],
+    "bank_account_id": "business_checking"
+  }
+}

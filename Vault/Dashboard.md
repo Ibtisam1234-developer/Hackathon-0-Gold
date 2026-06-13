@@ -1,0 +1,14 @@
+# Dashboard
+- Bank Balance: $0.00
+- Pending Messages count: 0
+- Active Projects list: None
+- Recent Activity log:
+  - ❌ LinkedIn post failed: LINKEDIN_DRAFT.md
+  - ✅ LinkedIn post published: LINKEDIN_DRAFT.md
+  - ✅ LinkedIn post published: LINKEDIN_TEST_POST.md
+  - ❌ Facebook post failed: FACEBOOK_TEST_POST.md
+  - ✅ LinkedIn post published: LINKEDIN_live_test.md
+  - 📢 LinkedIn post published: LINKEDIN_live_test.md
+  - 📢 LinkedIn post published: LINKEDIN_live_test.md
+  - 📢 LinkedIn post published: LINKEDIN_live_test.md
+  - 📢 LinkedIn post published: LINKEDIN_live_test.md
